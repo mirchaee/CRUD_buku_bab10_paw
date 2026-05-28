@@ -1,59 +1,256 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 👨‍🎓 Roniarta Sibarani
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+### NIM : 245150200111036
 
-## About Laravel
+**Program Studi Teknologi Informasi**
+**Fakultas Ilmu Komputer — Universitas Brawijaya**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+# 📚 Praktikum Bab 10 — Web Framework
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## Aplikasi Manajemen Koleksi Buku (CRUD + Authentication)
 
-## Learning Laravel
+[![Laravel](https://img.shields.io/badge/Laravel-v12.x-FF2D20?logo=laravel\&logoColor=white)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-v8.4-777BB4?logo=php\&logoColor=white)](https://www.php.net)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-v4.x-06B6D4?logo=tailwindcss\&logoColor=white)](https://tailwindcss.com)
+[![Vite](https://img.shields.io/badge/Vite-v7.x-646CFF?logo=vite\&logoColor=white)](https://vite.dev)
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ✨ Tentang Proyek
 
-## Laravel Sponsors
+Aplikasi berbasis Laravel yang digunakan untuk mengelola koleksi buku dengan fitur autentikasi pengguna serta operasi CRUD (*Create, Read, Update, Delete*).
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Pengguna umum dapat melihat daftar dan detail buku tanpa harus login, sedangkan fitur manipulasi data hanya dapat dilakukan oleh pengguna yang telah terautentikasi.
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## 🚀 Fitur Utama
 
-## Contributing
+### 🔐 Authentication System
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Menggunakan Laravel Breeze untuk fitur:
 
-## Code of Conduct
+* Registrasi akun
+* Login pengguna
+* Logout
+* Manajemen profil
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 📖 Guest Access
 
-## Security Vulnerabilities
+Pengunjung tanpa login tetap dapat:
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+* Melihat daftar buku
+* Melihat detail buku
 
-## License
+### 🛡️ Protected CRUD Access
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Fitur berikut hanya dapat diakses oleh user yang sudah login:
+
+* Menambahkan buku
+* Mengedit buku
+* Menghapus buku
+
+### 🎨 Responsive UI
+
+Tampilan modern dan responsif menggunakan:
+
+* Tailwind CSS
+* Blade Template Engine
+* Vite
+
+---
+
+## 🛠️ Teknologi yang Digunakan
+
+| Teknologi      | Fungsi                     |
+| -------------- | -------------------------- |
+| Laravel 12     | Backend Framework          |
+| PHP 8.4        | Bahasa Pemrograman         |
+| Blade          | Template Engine            |
+| Tailwind CSS   | Styling UI                 |
+| Vite           | Asset Bundler              |
+| SQLite         | Database                   |
+| Laravel Breeze | Authentication Scaffolding |
+
+---
+
+## 🧩 Arsitektur MVC
+
+### 📌 Model
+
+Model `Book` merepresentasikan tabel `books` menggunakan Eloquent ORM.
+
+### 📌 View
+
+Blade digunakan untuk menampilkan antarmuka pengguna secara dinamis.
+
+### 📌 Controller
+
+`BookController` menangani:
+
+* Request HTTP
+* Validasi data
+* Logika CRUD
+
+### 📌 Security
+
+Laravel menyediakan:
+
+* Password hashing
+* CSRF protection (`@csrf`)
+* Middleware authentication
+
+---
+
+# ⚙️ Instalasi Lokal
+
+## 1️⃣ Prasyarat
+
+Pastikan perangkat telah memiliki:
+
+* PHP 8.2+
+* Composer
+* Node.js & NPM
+* Laravel Herd / XAMPP
+
+---
+
+## 2️⃣ Clone Repository
+
+```bash
+git clone https://github.com/mirchaee/CRUD_buku_bab10_paw.git
+cd CRUD_buku_bab10_paw
+```
+
+---
+
+## 3️⃣ Install Dependency
+
+### Backend Dependency
+
+```bash
+composer install
+```
+
+### Frontend Dependency
+
+```bash
+npm install
+```
+
+---
+
+## 4️⃣ Konfigurasi Environment
+
+Salin file environment:
+
+```bash
+cp .env.example .env
+```
+
+Generate application key:
+
+```bash
+php artisan key:generate
+```
+
+---
+
+## 5️⃣ Setup Database
+
+Project menggunakan SQLite secara default.
+
+Jalankan migrasi database:
+
+```bash
+php artisan migrate
+```
+
+Jika muncul prompt pembuatan database, ketik:
+
+```bash
+yes
+```
+
+---
+
+## 6️⃣ Build Asset Frontend
+
+```bash
+npm run build
+```
+
+---
+
+## 7️⃣ Menjalankan Aplikasi
+
+### Jika menggunakan Laravel Herd
+
+Buka:
+
+```bash
+http://laravel-framework.test/books
+```
+
+### Jika menggunakan PHP Artisan Server
+
+Jalankan:
+
+```bash
+php artisan serve
+```
+
+Lalu buka:
+
+```bash
+http://127.0.0.1:8000/books
+```
+
+---
+
+
+# 📂 Struktur Fitur
+
+```text
+CRUD Buku
+│
+├── Authentication
+│   ├── Login
+│   ├── Register
+│   └── Profile
+│
+├── Books
+│   ├── Create
+│   ├── Read
+│   ├── Update
+│   └── Delete
+│
+└── Middleware Protection
+```
+
+---
+
+# 👨‍💻 Repository
+
+GitHub Repository:
+
+```text
+https://github.com/mirchaee/CRUD_buku_bab10_paw
+```
+
+---
+
+# 📝 Catatan
+
+Project ini dibuat sebagai bagian dari Praktikum Web Framework Bab 10 dengan implementasi:
+
+* CRUD Laravel
+* Authentication
+* Middleware Authorization
+* MVC Architecture
+* Responsive UI Design
+
+---
+
