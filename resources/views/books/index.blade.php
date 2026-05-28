@@ -8,6 +8,15 @@
                 <a href="{{ route('books.create') }}" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded text-sm">
                     + Tambah Buku Baru
                 </a>
+            @else
+                <div class="space-x-2">
+                    <a href="{{ route('login') }}" class="bg-gray-500 hover:bg-gray-700 text-white font-bold py-2 px-4 rounded text-sm">
+                        Masuk (Log In)
+                    </a>
+                    <a href="{{ route('register') }}" class="bg-green-500 hover:bg-green-700 text-white font-bold py-2 px-4 rounded text-sm">
+                        Daftar Akun
+                    </a>
+                </div>
             @endauth
         </div>
     </x-slot>
